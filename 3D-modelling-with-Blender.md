@@ -10,8 +10,13 @@ However, because Blender is so versatile, it is also very complicated. While it 
 
 ### Applications for the Digital Twin Builder Project
 
-Blender would be a useful tool for someone wanting to make a lot of high quality, customised 3D models. For the purposes of this project, the focus should be more on software development, and due to the steep learning curve and time constraints, I don't think Blender is a viable option.
+Blender would be a useful tool for someone wanting to make a lot of high quality, customised 3D models. For the purposes of this project, the focus should be more on software development. I was able to become proficient enough with sculpting in Blender to create a simple lawn flamingo after a couple days of working with it. I think that it would be possible to use Blender to create very simple models, if this was necessary. Although, this would still be time consuming. Creating complicated models would require more time spent understanding other tools available in Blender, and is probably outside the scope of this project.
 
 ### How to use it
 
+Blender is a modelling tool with multiple different ways to work. I mostly used the sculpting features which allows you to push, pull, and modify 3D shapes like clay. I know that there are also ways to work in Blender by creating, manipulating and combining basic 3D shapes. There are also many options that allow you to change the way that things are rendered, using textures and lighting effects. However, my knowledge of Blender is very limited.
+
+The best way to get started in Blender would be by following tutorials. There are many tutorials out there, and I think that if you wanted to become proficient at it, the best thing to do would be to find a beginners tutorial that takes you through the process of making multiple different 3D models.
+
 ### Time estimation
+
