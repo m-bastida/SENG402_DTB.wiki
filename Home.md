@@ -7,3 +7,5 @@ The purpose of this project is to investigate the development of an application 
 ### Research
 
 [3D modelling with Blender](https://github.com/m-bastida/SENG402_DTB/wiki/3D-modelling-with-Blender)
+
+[Parametric Models](https://github.com/m-bastida/SENG402_DTB/wiki/Parametric-Models)
