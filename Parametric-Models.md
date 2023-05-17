@@ -1,0 +1,7 @@
+# Parametric models for displaying data visually
+
+The features that we want to display often have values that dictate height, shape and other qualities. These values can be calculated from the LiDAR scans and satellite imagery. When we display these features with representative 3D models, it would be more accurate if we could modify the 3D models depending on these features. I will investigate methods of creating parametric 3D models that could have their appearances changed based on the feature attributes.
+
+## Initial impressions
+
+While there are multiple 3D modelling programs that allow for setting parameters to generate models, once that model is exported those parameters cannot be modified again. I have not been able to find a program that will allow this, although I will do some more investigation. It seems that the more achievable option would be to break each model into parts that can be separately rearranged and scaled to form a differently appearing model. I am not sure what the difficulty of this would be, although I imagine that most of the issue with this would be in the creation of the model, rather than the manipulation of it to create different outputs. Also this would be more likely to create more complex models that could impact the performance of the application.
